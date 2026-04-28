@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URBN CTRL — Streetwear Culture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">URBN<span>CTRL</span></div>
+    <ul class="nav__links">
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#drops">New Drops</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge">3</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#collection" onclick="closeMobileMenu()">Collection</a></li>
+      <li><a href="#drops" onclick="closeMobileMenu()">New Drops</a></li>
+      <li><a href="#lookbook" onclick="closeMobileMenu()">Lookbook</a></li>
+      <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__noise"></div>
+      <div class="hero__gradient"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__tag">
+        <span class="pulse"></span> SS26 Collection — Có mặt ngay hôm nay
+      </div>
+      <h1 class="hero__title">
+        DEFINE<br />YOUR<br /><span class="outline">CULTURE</span>
+      </h1>
+      <p class="hero__sub">Streetwear không chỉ là quần áo — đó là ngôn ngữ của thế hệ.</p>
+      <div class="hero__cta">
+        <a href="#collection" class="btn btn--primary">Shop Now</a>
+        <a href="#lookbook" class="btn btn--ghost">View Lookbook</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero__floating-tags">
+      <span class="float-tag f1">LIMITED</span>
+      <span class="float-tag f2">DROP #07</span>
+      <span class="float-tag f3">SS'26</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>FREE SHIP ĐƠN TRÊN 500K</span><span>★</span>
+      <span>NEW DROP MỖI THỨ 6</span><span>★</span>
+      <span>HÀNG LIMITED — SỐ LƯỢNG CÓ HẠN</span><span>★</span>
+      <span>AUTHENTIC GUARANTEE</span><span>★</span>
+      <span>FREE SHIP ĐƠN TRÊN 500K</span><span>★</span>
+      <span>NEW DROP MỖI THỨ 6</span><span>★</span>
+      <span>HÀNG LIMITED — SỐ LƯỢNG CÓ HẠN</span><span>★</span>
+      <span>AUTHENTIC GUARANTEE</span><span>★</span>
+    </div>
+  </div>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// ALL PRODUCTS</span>
+        <h2 class="section-title">SHOP THE COLLECTION</h2>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="hoodie">Hoodie</button>
+          <button class="filter-tab" data-filter="tee">Tee</button>
+          <button class="filter-tab" data-filter="pants">Pants</button>
+          <button class="filter-tab" data-filter="accessories">Accessories</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-category="hoodie">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p1">
+              <div class="placeholder-shape">
+                <img src="./img2_.jpg " alt="">
+              </div>
+              <span class="placeholder-label">OVERSIZED HOODIE</span>
+            </div>
+            <div class="product-card__badges">
+              <span class="badge badge--new">NEW</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Hoodie</span>
+            <h3 class="product-card__name">Void Oversized Hoodie</h3>
+            <div class="product-card__bottom">
+              <span class="product-card__price">750.000đ</span>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#1a1a1a" title="Black"></span>
+                <span class="color-dot" style="background:#f5f0e8" title="Cream"></span>
+                <span class="color-dot" style="background:#4a3f35" title="Brown"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card featured" data-category="tee">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p2">
+              <div class="placeholder-shape"></div>
+              <span class="placeholder-label">GRAPHIC TEE</span>
+            </div>
+            <div class="product-card__badges">
+              <span class="badge badge--hot">HOT</span>
+              <span class="badge badge--sale">-20%</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Tee</span>
+            <h3 class="product-card__name">Static Noise Graphic Tee</h3>
+            <div class="product-card__bottom">
+              <div>
+                <span class="product-card__price">380.000đ</span>
+                <span class="product-card__old-price">480.000đ</span>
+              </div>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#ffffff; border: 1px solid #ddd"></span>
+                <span class="color-dot" style="background:#2d4a3e"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="pants">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p3">
+              <div class="placeholder-shape"></div>
+              <span class="placeholder-label">CARGO PANTS</span>
+            </div>
+            <div class="product-card__badges">
+              <span class="badge badge--limited">LIMITED</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Pants</span>
+            <h3 class="product-card__name">Tactical Cargo Pants</h3>
+            <div class="product-card__bottom">
+              <span class="product-card__price">920.000đ</span>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#3d3d3d"></span>
+                <span class="color-dot" style="background:#556b2f"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="accessories">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p4">
+              <div class="placeholder-shape"></div>
+              <span class="placeholder-label">SNAPBACK CAP</span>
+            </div>
+            <div class="product-card__badges">
+              <span class="badge badge--new">NEW</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Accessories</span>
+            <h3 class="product-card__name">Urban Snapback Cap</h3>
+            <div class="product-card__bottom">
+              <span class="product-card__price">280.000đ</span>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#c8102e"></span>
+                <span class="color-dot" style="background:#f5f0e8"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="hoodie">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p5">
+              <div class="placeholder-shape"></div>
+              <span class="placeholder-label">ZIP HOODIE</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Hoodie</span>
+            <h3 class="product-card__name">Glitch Zip-Up Hoodie</h3>
+            <div class="product-card__bottom">
+              <span class="product-card__price">680.000đ</span>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#4a3f35"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tee">
+          <div class="product-card__img">
+            <div class="product-img-placeholder p6">
+              <div class="placeholder-shape"></div>
+              <span class="placeholder-label">LONG SLEEVE</span>
+            </div>
+            <div class="product-card__badges">
+              <span class="badge badge--hot">HOT</span>
+            </div>
+            <div class="product-card__overlay">
+              <button class="btn btn--white quick-add">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__cat">Tee</span>
+            <h3 class="product-card__name">Signal Long Sleeve Tee</h3>
+            <div class="product-card__bottom">
+              <span class="product-card__price">420.000đ</span>
+              <div class="product-colors">
+                <span class="color-dot" style="background:#1a1a1a"></span>
+                <span class="color-dot" style="background:#2d4a3e"></span>
+                <span class="color-dot" style="background:#6b3a3a"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="collection__more">
+        <a href="#" class="btn btn--outline">Load More Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DROP COUNTDOWN -->
+  <section class="drops" id="drops">
+    <div class="drops__bg">
+      <div class="drops__noise"></div>
+    </div>
+    <div class="container">
+      <div class="drops__inner">
+        <div class="drops__info">
+          <span class="section-tag light">// EXCLUSIVE DROP</span>
+          <h2 class="drops__title">DROP #08<br /><span class="outline-light">INCOMING</span></h2>
+          <p class="drops__desc">Bộ sưu tập giới hạn tiếp theo — chỉ 200 bộ. Đăng ký để nhận thông báo trước.</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown__unit">
+              <span class="countdown__num" id="days">02</span>
+              <span class="countdown__label">Days</span>
+            </div>
+            <span class="countdown__sep">:</span>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="hours">14</span>
+              <span class="countdown__label">Hours</span>
+            </div>
+            <span class="countdown__sep">:</span>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="minutes">32</span>
+              <span class="countdown__label">Minutes</span>
+            </div>
+            <span class="countdown__sep">:</span>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="seconds">00</span>
+              <span class="countdown__label">Seconds</span>
+            </div>
+          </div>
+          <form class="notify-form" onsubmit="handleNotify(event)">
+            <input type="email" placeholder="Email của bạn..." required />
+            <button type="submit" class="btn btn--primary">Notify Me</button>
+          </form>
+        </div>
+        <div class="drops__preview">
+          <div class="drops__preview-card">
+            <div class="drops__preview-img">
+              <div class="drop-placeholder">
+                <div class="drop-shape-1"></div>
+                <div class="drop-shape-2"></div>
+                <span>DROP #08</span>
+              </div>
+            </div>
+            <div class="drops__preview-tag">COMING SOON — 200 PIECES</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="lookbook" id="lookbook">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// VISUAL IDENTITY</span>
+        <h2 class="section-title">LOOKBOOK SS'26</h2>
+      </div>
+      <div class="lookbook-grid">
+        <div class="lookbook-item lb-tall">
+          <div class="lb-placeholder lb-p1">
+            <div class="lb-overlay">
+              <span>VOID SET</span>
+              <small>Hoodie + Cargo Pants</small>
+            </div>
+          </div>
+        </div>
+        <div class="lookbook-item">
+          <div class="lb-placeholder lb-p2">
+            <div class="lb-overlay">
+              <span>URBAN SET</span>
+              <small>Graphic Tee + Cap</small>
+            </div>
+          </div>
+        </div>
+        <div class="lookbook-item">
+          <div class="lb-placeholder lb-p3">
+            <div class="lb-overlay">
+              <span>SIGNAL SET</span>
+              <small>Long Sleeve + Pants</small>
+            </div>
+          </div>
+        </div>
+        <div class="lookbook-item lb-wide">
+          <div class="lb-placeholder lb-p4">
+            <div class="lb-overlay">
+              <span>GLITCH SET</span>
+              <small>Full Outfit Drop #07</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <h4>Free Shipping</h4>
+          <p>Miễn phí vận chuyển cho đơn hàng từ 500.000đ trên toàn quốc.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>100% Authentic</h4>
+          <p>Tất cả sản phẩm đều được kiểm định chất lượng và có giấy tờ chứng nhận.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h4>Support 24/7</h4>
+          <p>Đội ngũ hỗ trợ luôn sẵn sàng giải đáp mọi thắc mắc của bạn.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 4v6h6M23 20v-6h-6"/><path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4-4.64 4.36A9 9 0 0 1 3.51 15"/></svg>
+          </div>
+          <h4>Easy Returns</h4>
+          <p>Đổi trả dễ dàng trong vòng 7 ngày nếu sản phẩm không vừa ý.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__text">
+          <span class="section-tag">// OUR STORY</span>
+          <h2 class="about__title">BORN ON<br /><span class="accent">THE STREET</span></h2>
+          <p>URBN CTRL ra đời từ góc phố Sài Gòn năm 2021 — nơi những bức tường graffiti gặp gỡ âm nhạc underground và văn hóa skate. Chúng tôi không chỉ bán quần áo; chúng tôi xây dựng một cộng đồng.</p>
+          <p>Mỗi thiết kế là một tuyên ngôn. Mỗi drop là một sự kiện. Mỗi khách hàng là một phần của culture mà chúng tôi cùng nhau viết lên.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">50K+</span>
+              <span class="stat__label">Khách hàng</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">200+</span>
+              <span class="stat__label">Sản phẩm</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">4.9★</span>
+              <span class="stat__label">Đánh giá</span>
+            </div>
+          </div>
+          <a href="#collection" class="btn btn--primary">Shop The Culture</a>
+        </div>
+        <div class="about__visual">
+          <div class="about__img-frame">
+            <div class="about-placeholder">
+              <div class="about-shape-1"></div>
+              <div class="about-shape-2"></div>
+              <span class="about-brand-text">URBN<br/>CTRL</span>
+            </div>
+          </div>
+          <div class="about__tag-floating">EST. 2021 — SGN</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// COMMUNITY SAYS</span>
+        <h2 class="section-title">WHAT THEY SAY</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Chất vải đỉnh, form đẹp không cần chỉnh. Mặc đi chơi ai cũng hỏi mua ở đâu."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av1">MQ</div>
+            <div>
+              <span class="author-name">Minh Quân</span>
+              <span class="author-handle">@minhquan.street</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured-review">
+          <div class="stars">★★★★★</div>
+          <p>"Drop #07 đặt lúc 10h sáng, 11h hết sạch. May mà kịp. Hoodie Void đẹp nhất tủ đồ mình."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av2">TL</div>
+            <div>
+              <span class="author-name">Thảo Linh</span>
+              <span class="author-handle">@thaolinh.vibe</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ship nhanh, đóng gói đẹp, sản phẩm hơn cả mong đợi. Đây là brand mình sẽ mua lại nhiều lần."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av3">PH</div>
+            <div>
+              <span class="author-name">Phúc Hải</span>
+              <span class="author-handle">@phai.fits</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter__bg"></div>
+    <div class="container">
+      <div class="newsletter__inner">
+        <div class="newsletter__badge">EXCLUSIVE ACCESS</div>
+        <h2 class="newsletter__title">JOIN THE MOVEMENT</h2>
+        <p>Nhận thông báo drop trước 24h, ưu đãi độc quyền và nội dung behind-the-scenes.</p>
+        <form class="newsletter__form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Nhập email của bạn..." required />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <span class="newsletter__note">Không spam. Unsubscribe bất cứ lúc nào.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">URBN<span>CTRL</span></div>
+          <p>Streetwear Culture — Born in Saigon, worn everywhere.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram" class="social-link">IG</a>
+            <a href="#" aria-label="TikTok" class="social-link">TK</a>
+            <a href="#" aria-label="Facebook" class="social-link">FB</a>
+            <a href="#" aria-label="YouTube" class="social-link">YT</a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h5>Shop</h5>
+            <ul>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Hoodies</a></li>
+              <li><a href="#">Tees</a></li>
+              <li><a href="#">Pants</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h5>Info</h5>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Lookbook</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Sustainability</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h5>Support</h5>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 URBN CTRL. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
